@@ -1,7 +1,7 @@
 {
-    "code": 33,
-    "name": "1.0.32",
+    "code": 34,
+    "name": "1.0.33",
     "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
     "force": false,
-    "note": "上传凭证换了新指引，告诉你 GitHub 令牌去哪生成、勾哪个权限"
+    "note": "修好了更新弹窗收不到的问题：以前请求次数被限量，人一多后面的就查不到新版本，现在全部改走不限量的直链"
 }
