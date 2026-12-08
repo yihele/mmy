@@ -1,7 +1,7 @@
 {
     "code": 33,
-    "name": "1.0.31",
+    "name": "1.0.32",
     "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
     "force": false,
-    "note": "这条只是链路测试，看到弹窗说明云端是通的，点稍后再说即可"
+    "note": "上传凭证换了新指引，告诉你 GitHub 令牌去哪生成、勾哪个权限"
 }
