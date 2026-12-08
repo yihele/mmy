@@ -1,7 +1,7 @@
 {
-    "code": 34,
-    "name": "1.0.33",
+    "code": 35,
+    "name": "1.0.34",
     "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
     "force": false,
-    "note": "修好了更新弹窗收不到的问题：以前请求次数被限量，人一多后面的就查不到新版本，现在全部改走不限量的直链"
+    "note": "分享图片、分享二维码不再卡：本机存过就直接发，后台悄悄更新；二维码扫不出来的问题也一起修好了"
 }
