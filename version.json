@@ -1,7 +1,7 @@
 {
-    "code": 31,
-    "name": "1.0.30",
-    "url": "https://github.com/yihele/mmy/releases/download/v1.0.31/mmy-latest.apk",
+    "code": 32,
+    "name": "1.0.31",
+    "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
     "force": false,
-    "note": "百宝箱右上角可切成列表；新增 H5 工具容器，工具页面改成云端离线包，以后改页面不再发版；内置「豆包账号」工具"
+    "note": "云端换到 GitHub，软件表、图标、在线更新恢复正常"
 }
