@@ -1,0 +1,46 @@
+{
+  "version": 6,
+  "tools": [
+    {
+      "id": "parse",
+      "name": "视频解析",
+      "icon": "",
+      "desc": "抖音链接一键出档",
+      "type": "script",
+      "scriptUrl": "https://raw.githubusercontent.com/yihele/mmy/main/scripts/douyin.js",
+      "homepage": "https://www.douyin.com/"
+    },
+    {
+      "id": "qr",
+      "name": "二维码",
+      "icon": "",
+      "desc": "网页生成二维码",
+      "type": "web",
+      "url": "https://cli.im/"
+    },
+    {
+      "id": "doubao-account",
+      "name": "豆包账号",
+      "icon": "",
+      "desc": "管好几个号，额度用完手动换",
+      "type": "h5",
+      "pkg": {
+        "url": "https://raw.githubusercontent.com/yihele/mmy/main/h5/doubao-account.zip",
+        "ver": 1,
+        "md5": "bdadd928808781d2d24dc978a57c0a65"
+      }
+    },
+    {
+      "id": "tishici",
+      "name": "提词器",
+      "icon": "",
+      "desc": "台词滚动、镜像、金句卡",
+      "type": "h5",
+      "pkg": {
+        "url": "https://raw.githubusercontent.com/yihele/mmy/main/h5/tishici.zip",
+        "ver": 1,
+        "md5": "6d2f016402774db899a83f8028c20f0a"
+      }
+    }
+  ]
+}

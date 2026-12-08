@@ -1,0 +1,4 @@
+11-25 03:55 | blackshark SHARK PAR-A0 | 1.0.17 | af4lda
+11-25 13:43 | HUAWEI BRA-AL00 | 1.0.17 | m4uu8d
+11-25 13:46 | vivo V2134A | 1.0.14 | i8mfna
+11-25 18:20 | vivo V2338A | 1.0.18 | 26uhtq

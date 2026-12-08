@@ -1,0 +1,7 @@
+11-14 00:09 | blackshark SHARK PAR-A0 | 1.8.111 | af4lda
+11-14 16:35 | vivo V2163A | 1.8.111 | qixvn9
+11-14 17:07 | vivo V2134A | 1.8.111 | i8mfna
+11-14 22:30 | OPPO PENM00 | 1.8.121 | hbuaxs
+11-14 22:43 | vivo V2047A | 1.8.111 | wnasu8
+11-14 22:44 | HUAWEI OCE-AN50 | 1.8.110 | pkq2no
+11-14 23:00 | HUAWEI ELS-AN00 | 1.8.121 | lgcw7b

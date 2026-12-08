@@ -1,0 +1,6 @@
+11-13 03:04 | blackshark SHARK PAR-A0 | 1.8.111 | af4lda
+11-13 06:11 | vivo V2047A | 1.8.111 | wnasu8
+11-13 06:23 | vivo V2163A | 1.8.110 | qixvn9
+11-13 06:43 | vivo V2047A | 1.8.111 | fgdmq1
+11-13 06:53 | vivo V2134A | 1.8.111 | 73jsq1
+11-13 21:21 | vivo V2134A | 1.8.110 | i8mfna

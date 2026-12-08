@@ -1,0 +1,10 @@
+11-18 00:21 | blackshark SHARK PAR-A0 | 1.8.121 | af4lda
+11-18 00:51 | vivo V2047A | 1.8.121 | wnasu8
+11-18 01:54 | vivo V2047A | 1.8.121 | fgdmq1
+11-18 02:18 | samsung SM-G9860 | 1.0.4 | mmv89f
+11-18 02:24 | HUAWEI ELS-AN00 | 1.8.121 | lgcw7b
+11-18 12:52 | OPPO PENM00 | 1.8.121 | hbuaxs
+11-18 13:24 | samsung SM-G9860 | 1.0.7 | tlk2ni
+11-18 13:25 | samsung SM-G9860 | 1.0.8 | i99pni
+11-18 16:32 | HUAWEI OCE-AN50 | 1.8.121 | pkq2no
+11-18 18:06 | vivo V2134A | 1.0.10 | 73jsq1

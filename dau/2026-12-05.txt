@@ -1,0 +1,5 @@
+12-05 01:10 | blackshark SHARK PAR-A0 | 1.0.30 | af4lda
+12-05 01:34 | vivo V2134A | 1.0.30 | i8mfna
+12-05 13:10 | vivo V2047A | 1.0.30 | wnasu8
+12-05 13:18 | HUAWEI OCE-AN50 | 1.0.30 | pkq2no
+12-05 13:31 | vivo V2134A | 1.0.30 | 73jsq1

@@ -1,0 +1,12 @@
+11-16 06:26 | vivo V2134A | 1.8.121 | i8mfna
+11-16 08:14 | blackshark SHARK PAR-A0 | 1.8.121 | af4lda
+11-16 09:03 | vivo V2047A | 1.8.121 | wnasu8
+11-16 15:31 | vivo V2134A | 1.8.121 | 73jsq1
+11-16 15:54 | vivo V2163A | 1.8.121 | qixvn9
+11-16 19:12 | HUAWEI ELS-AN00 | 1.8.121 | lgcw7b
+11-16 19:15 | vivo V2047A | 1.8.121 | w8tle0
+11-16 19:18 | HUAWEI JEF-AN00 | 1.8.121 | lrvda2
+11-16 19:33 | vivo V2134A | 1.8.121 | 8niz0p
+11-16 20:35 | OPPO PENM00 | 1.8.121 | hbuaxs
+11-16 20:41 | HUAWEI OCE-AN50 | 1.8.121 | pkq2no
+11-16 20:45 | vivo V2047A | 1.8.111 | fgdmq1

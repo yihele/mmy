@@ -1,0 +1,7 @@
+11-23 18:09 | blackshark SHARK PAR-A0 | 1.0.10 | af4lda
+11-23 18:55 | HUAWEI JEF-AN00 | 1.0.10 | lrvda2
+11-23 19:14 | vivo V2047A | 1.0.10 | wnasu8
+11-23 19:40 | vivo V2047A | 1.0.13 | fgdmq1
+11-23 20:01 | vivo V2047A | 1.0.10 | w8tle0
+11-23 20:02 | vivo V2163A | 1.0.10 | qixvn9
+11-23 20:03 | vivo V2134A | 1.0.10 | i8mfna
