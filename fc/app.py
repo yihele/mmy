@@ -18,10 +18,11 @@ FIXED = {
     "contact.json": "application/json; charset=utf-8",
     "pins.json": "application/json; charset=utf-8",
     "share.json": "application/json; charset=utf-8",
+    "version.json": "application/json; charset=utf-8",
 }
 
-READ_KEY = "f4x7388b3l2mt3md"
-WRITE_KEY = "srzq7jstv37levnt8zat1gyf4e2s"
+READ_KEY = os.environ.get("MMY_READ_KEY", "")   # 真实值配在 FC 环境变量里，不进仓库
+WRITE_KEY = os.environ.get("MMY_WRITE_KEY", "")  # 真实值配在 FC 环境变量里，不进仓库
 MAX_BODY = 12 * 1024 * 1024
 APK_TYPE = "application/vnd.android.package-archive"
 
