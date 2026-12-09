@@ -1,10 +1,10 @@
 {
-    "code": 36,
-    "name": "1.0.35",
+    "code": 37,
+    "name": "1.0.36",
     "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
-    "size": 3520452,
+    "size": 3775378,
     "force": false,
-    "note": "下载加了好几条备用线路，一条不通自动换下一条；下完会核对文件大小和签名，装不上、下到半截的情况都会自动重试别的线路",
+    "note": "分享海报和二维码换成新地址了，扫码直接能下；图标第一次打开就出来，不用再点第二次",
     "mirrors": [
         "",
         "https://ghfast.top/",
