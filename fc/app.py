@@ -79,12 +79,15 @@ def oss_request(method, name, ak, sk, token, body=None, ctype=""):
 class H(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
-    def _send(self, code, ctype, body):
+    def _send(self, code, ctype, body, filename=""):
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store, no-cache, must-revalidate")
         self.send_header("Access-Control-Allow-Origin", "*")
+        if filename:
+            # 浏览器按这里的文件名落盘，这样对方下到的是 .apk，不是 .bin
+            self.send_header("Content-Disposition", 'attachment; filename="%s"' % filename)
         self.end_headers()
         if self.command != "HEAD":
             self.wfile.write(body)
@@ -133,7 +136,9 @@ class H(BaseHTTPRequestHandler):
         if status != 200:
             return self._send(502, "application/json; charset=utf-8",
                               ('{"ok":false,"err":"oss %d"}' % status).encode())
-        self._send(200, ctype, body)
+        # 更新包附带 .apk 文件名，浏览器就存成 apk，不用让用户改后缀
+        fname = "mmy.apk" if name.startswith("apk/") else ""
+        self._send(200, ctype, body, fname)
 
     def do_HEAD(self):
         name, _ = self._target()
