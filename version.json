@@ -1,10 +1,10 @@
 {
-    "code": 37,
-    "name": "1.0.36",
+    "code": 38,
+    "name": "1.0.37",
     "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
-    "size": 3775378,
+    "size": 3773642,
     "force": false,
-    "note": "分享海报和二维码换成新地址了，扫码直接能下；图标第一次打开就出来，不用再点第二次",
+    "note": "后台改了表格，App 自己会刷新；保存不再清空软件大小；启动更快了；文件权限只问一次",
     "mirrors": [
         "",
         "https://ghfast.top/",
