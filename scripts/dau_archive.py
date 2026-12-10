@@ -134,6 +134,27 @@ def save_day(date, rows):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
         f.write("\n")
+
+    # 人看的版本：沿用 11-10 到 12-08 那批历史文件的格式
+    #   11-16 06:26 | vivo V2134A | 1.8.121 | i8mfna
+    # 一天一个 dau/<日期>.txt，原始条数，不去重
+    txt = os.path.join(ROOT, date + ".txt")
+    lines = [
+        "%s | %s | %s | %s" % (r.get("t", ""), r.get("model", ""), r.get("ver", ""), r.get("dev", ""))
+        for r in sorted(rows, key=lambda x: x["ts"])
+    ]
+    # 保护历史：仓库里已有的当天文件如果比这次抓到的更全，就不覆盖
+    if os.path.exists(txt):
+        try:
+            with open(txt, encoding="utf-8") as f:
+                old_n = sum(1 for line in f if line.strip())
+        except Exception:
+            old_n = 0
+        if old_n > len(lines):
+            log("%s 已有 %d 行，多于本次 %d 行，保留原文件" % (date, old_n, len(lines)))
+            return obj
+    with open(txt, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + ("\n" if lines else ""))
     return obj
 
 
@@ -156,9 +177,12 @@ def save_readme():
 
 ## 看哪儿
 
+- **`<日期>.txt`** —— 一天一个文件，一行一条，就是最直观的那份：
+  `12-10 19:31 | vivo V2047A | 1.0.45 | fgdmq1`
+  格式和 2026-11-10 到 12-08 那批老文件完全一致，历史连得上。
 - `latest.json` —— 最近一天的真实人数
 - `day/<日期>.json` —— 某天的设备名单（已按设备号去重）
-- `archive/<日期>.jsonl` —— 原始消息，一行一条，不去重
+- `archive/<日期>.jsonl` —— 原始消息，一行一条，带 ntfy 消息 id，用来去重
 
 ## 字段说明
 
@@ -179,6 +203,8 @@ def save_readme():
 ## 注意
 
 ntfy 免费版消息只保留 12 小时，本仓库每小时抓一次，有 12 倍余量，不会漏。
+
+2026-12-09 和 12-10 早期的明细在启用本流程之前就已经过期，补不回来了，从 12-10 16:30 之后开始是完整的。
 """
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write(text)
