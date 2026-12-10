@@ -126,3 +126,22 @@ raw 和 GitHub API 都拿不到时（匿名限额 60 次/小时可能被共享 I
 - 阿里云写密钥：`/home/user/.private/mmy_write_key`
 - 手机端：`/sdcard/毛毛雨/`（`data.key`、`github.token`、`cache/`、`iconcache/` 等）
 - **手机里的 `github.token` 必须填上面那个 token**，不然后台保存会回落函数（照样能存，但要花钱）
+
+## 十、打卡明细归档（2026-12-10 接入，免费）
+
+ntfy 免费版消息**只留 12 小时**（官方默认 `cache-duration: 12h`，内存缓存，重启即清）。
+所以加了 GitHub Actions 每小时抓一次，存进仓库永久保存。**App 代码不动，不发版。**
+
+```
+App 打卡 → ntfy（12 小时）→ Actions 每小时第 7 分钟抓 → dau/ 永久归档
+```
+
+- `.github/workflows/dau-archive.yml` —— 定时任务，公开仓库 Actions 不收费
+- `scripts/dau_archive.py` —— 抓取、按 ntfy 消息 id 去重、按设备号算真实人数
+- `dau/<日期>.txt` —— 一天一个，`12-10 19:31 | vivo V2047A | 1.0.45 | fgdmq1`，**和 11-10～12-08 历史文件格式一致**
+- `dau/day/<日期>.json` —— `count`（去重人数）/ `raw`（原始条数）
+- `dau/latest.json` —— 最近一天概览
+
+**改工作流文件必须用带 `workflow` scope 的 token**，只有 `repo` 权限会返回 404。
+`dau/<日期>.txt` 已存在且行数更多时不覆盖，保护历史。
+2026-12-09 和 12-10 早上的明细在接入前就过期了，补不回来。
