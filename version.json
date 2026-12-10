@@ -1,7 +1,7 @@
 {
-  "code": 44,
-  "name": "1.0.43",
-  "size": 3778806,
+  "code": 45,
+  "name": "1.0.44",
+  "size": 3778554,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "更新下载优先走阿里云，GitHub 兜底"
+  "note": "数据改为全部走 GitHub，只有下包还走阿里云；打开软件不再调用云函数"
 }
