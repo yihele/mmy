@@ -1,7 +1,7 @@
 {
-  "code": 48,
-  "name": "1.0.47",
-  "size": 3796822,
+  "code": 49,
+  "name": "1.0.48",
+  "size": 3796858,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "修开屏黑屏问题，启动图正常显示了"
+  "note": "数据统计改好了：点开就出，14 天能看出每天几个人"
 }
