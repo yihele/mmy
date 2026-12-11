@@ -1,15 +1,7 @@
 {
-  "code": 49,
-  "name": "1.0.48",
-  "size": 3796858,
-  "force": false,
-  "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
-  "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
-  "mirrors": [
-    "",
-    "https://ghfast.top/",
-    "https://gh-proxy.com/",
-    "https://ghproxy.net/"
-  ],
-  "note": "数据统计改好了：点开就出，14 天能看出每天几个人"
+ "code": 50,
+ "name": "1.0.49",
+ "size": 3799362,
+ "note": "数据统计：点某一天能看当天是哪几台设备（机型/版本/设备号）",
+ "url": "https://github.com/yihele/mmy/releases/download/v1.0.49/mmy-latest.apk"
 }
