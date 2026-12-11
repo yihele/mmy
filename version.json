@@ -1,7 +1,7 @@
 {
-  "code": 46,
-  "name": "1.0.45",
-  "size": 3779494,
+  "code": 47,
+  "name": "1.0.46",
+  "size": 3795754,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "修下拉刷新一直转圈：去掉云函数兜底，只走 GitHub；网络慢会提示先用本地缓存"
+  "note": "启动图可以后台换了，开屏会动一下；新增公告弹窗，重要通知打开就能看到"
 }
