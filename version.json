@@ -1,7 +1,7 @@
 {
-  "code": 47,
-  "name": "1.0.46",
-  "size": 3795754,
+  "code": 48,
+  "name": "1.0.47",
+  "size": 3796822,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "启动图可以后台换了，开屏会动一下；新增公告弹窗，重要通知打开就能看到"
+  "note": "修开屏黑屏问题，启动图正常显示了"
 }
