@@ -1,13 +1,37 @@
 {
   "date": "2026-12-11",
-  "count": 1,
-  "raw": 1,
+  "count": 5,
+  "raw": 5,
   "devices": [
     {
       "t": "12-11 15:20",
       "model": "Xiaomi 2206122SC",
       "ver": "1.0.45",
       "dev": "bgvj90"
+    },
+    {
+      "t": "12-11 18:11",
+      "model": "Redmi 23013RK75C",
+      "ver": "1.0.45",
+      "dev": "44nisb"
+    },
+    {
+      "t": "12-11 18:18",
+      "model": "OPPO PFFM10",
+      "ver": "1.0.45",
+      "dev": "34e2e3"
+    },
+    {
+      "t": "12-11 18:23",
+      "model": "samsung SM-G9860",
+      "ver": "1.0.45",
+      "dev": "c3cyf5"
+    },
+    {
+      "t": "12-11 21:24",
+      "model": "vivo V2047A",
+      "ver": "1.0.45",
+      "dev": "fgdmq1"
     }
   ]
 }
