@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "tools": [
     {
       "id": "parse",
@@ -41,6 +41,14 @@
         "ver": 1,
         "md5": "6d2f016402774db899a83f8028c20f0a"
       }
+    },
+    {
+      "id": "pricewatch",
+      "name": "商城比价",
+      "icon": "",
+      "desc": "抖音商城关键词比价",
+      "type": "native",
+      "action": "PriceWatch"
     }
   ]
 }
