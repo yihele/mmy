@@ -1,6 +1,6 @@
 {
-  "code": 67,
-  "name": "1.0.66",
+  "code": 68,
+  "name": "1.0.67",
   "size": 24489658,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：排序点击后等 3 秒（原来 1.2 秒，下拉还没展开就截图，认不到价格升序）；没认到会重试一次"
+  "note": "比价：排序三步不再摘悬浮窗（摘窗会让下拉收起，认不到价格升序）；参照物恢复朴素包含匹配"
 }
