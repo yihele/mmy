@@ -1,0 +1,5 @@
+12-17 00:16 | vivo V2163A | 1.0.64 | qixvn9
+12-17 00:53 | vivo V2134A | 1.0.68 | i8mfna
+12-17 00:58 | blackshark SHARK PAR-A0 | 1.0.63 | af4lda
+12-17 01:03 | vivo V2047A | 1.0.63 | w8tle0
+12-17 01:04 | vivo V2134A | 1.0.53 | 73jsq1

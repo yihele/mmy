@@ -1,13 +1,19 @@
 {
   "date": "2026-12-16",
-  "count": 1,
-  "raw": 1,
+  "count": 2,
+  "raw": 2,
   "devices": [
     {
       "t": "12-16 02:25",
       "model": "blackshark SHARK PAR-A0",
       "ver": "1.0.53",
       "dev": "af4lda"
+    },
+    {
+      "t": "12-16 23:51",
+      "model": "vivo V2047A",
+      "ver": "1.0.17",
+      "dev": "w8tle0"
     }
   ]
 }
