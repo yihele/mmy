@@ -1,7 +1,7 @@
 {
-  "code": 60,
-  "name": "1.0.59",
-  "size": 3829134,
+  "code": 61,
+  "name": "1.0.60",
+  "size": 23832485,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：搜索后等待秒数可填、面板常驻显示商品1/2/3价格、抓界面自动复制"
+  "note": "比价：价格改截图+离线OCR识别（1.0.59以前节点读不到价），装包约24MB"
 }
