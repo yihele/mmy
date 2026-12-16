@@ -1,6 +1,6 @@
 {
-  "code": 65,
-  "name": "1.0.64",
+  "code": 66,
+  "name": "1.0.65",
   "size": 24489658,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：排序栏改 OCR 定位+手势点击（这版商城没「价格」那格，走综合→价格升序）；参照物只认 OCR；截图前自动摘悬浮窗"
+  "note": "比价：参照物改用标题前「旗舰」徽章判定（店名被截成「爱...旗舰店」，全名不在屏幕上）；排序栏走 OCR+手势点击"
 }
