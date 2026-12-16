@@ -1,6 +1,6 @@
 {
-  "code": 62,
-  "name": "1.0.61",
+  "code": 63,
+  "name": "1.0.62",
   "size": 23836581,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：加参照物（店铺名，必填），价格升序后只认目标店铺的货；第一屏没到价自动按价格升序再读一次；悬浮球加6行运行日志"
+  "note": "比价：定位不再依赖控件 id（混淆后跨版本随机），改为按控件类型和文字找；修复多窗口时取到空壳；悬浮窗改半透明黑底小窗，日志 8 行，按钮只留停止"
 }
