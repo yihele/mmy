@@ -1,7 +1,7 @@
 {
-  "code": 56,
-  "name": "1.0.55",
-  "size": 3822478,
+  "code": 57,
+  "name": "1.0.56",
+  "size": 3823730,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "百宝箱工具写进本地，断网也能全显示"
+  "note": "悬浮球加抓界面，修正前台应用识别"
 }
