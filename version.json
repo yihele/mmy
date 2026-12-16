@@ -1,7 +1,7 @@
 {
-  "code": 68,
-  "name": "1.0.67",
-  "size": 24489658,
+  "code": 69,
+  "name": "1.0.68",
+  "size": 24618730,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：排序三步不再摘悬浮窗（摘窗会让下拉收起，认不到价格升序）；参照物恢复朴素包含匹配"
+  "note": "比价：命中提示改成包内音频走闹钟流（不再依赖系统铃声，静音也能响）；排序先找「价格」格，没有才走综合下拉"
 }
