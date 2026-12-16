@@ -1,7 +1,7 @@
 {
-  "code": 57,
-  "name": "1.0.56",
-  "size": 3823730,
+  "code": 58,
+  "name": "1.0.57",
+  "size": 3823898,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "悬浮球加抓界面，修正前台应用识别"
+  "note": "商城比价：点停止即退出悬浮窗；只认抖音系包名，修切过去没反应"
 }
