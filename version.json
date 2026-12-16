@@ -1,7 +1,7 @@
 {
-  "code": 63,
-  "name": "1.0.62",
-  "size": 23836581,
+  "code": 64,
+  "name": "1.0.63",
+  "size": 24489658,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：定位不再依赖控件 id（混淆后跨版本随机），改为按控件类型和文字找；修复多窗口时取到空壳；悬浮窗改半透明黑底小窗，日志 8 行，按钮只留停止"
+  "note": "比价：OCR 换中文模型（之前拉丁模型认不出汉字，店名全丢）；参照物只认 OCR；截图前自动摘掉悬浮窗，不再把自己拍进去"
 }
