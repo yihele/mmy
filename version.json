@@ -1,6 +1,6 @@
 {
-  "code": 69,
-  "name": "1.0.68",
+  "code": 70,
+  "name": "1.0.69",
   "size": 24618730,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：命中提示改成包内音频走闹钟流（不再依赖系统铃声，静音也能响）；排序先找「价格」格，没有才走综合下拉"
+  "note": "比价：排序栏截图裁上部放大2.5倍再OCR、认标签剔非汉字、价格升序重试4次；认不到时打全量日志。提示音走包内音频"
 }
