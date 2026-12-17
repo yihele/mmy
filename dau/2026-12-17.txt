@@ -3,3 +3,6 @@
 12-17 00:58 | blackshark SHARK PAR-A0 | 1.0.63 | af4lda
 12-17 01:03 | vivo V2047A | 1.0.63 | w8tle0
 12-17 01:04 | vivo V2134A | 1.0.53 | 73jsq1
+12-17 11:20 | vivo V2047A | 1.0.53 | fgdmq1
+12-17 12:29 | HUAWEI JEF-AN00 | 1.0.69 | lrvda2
+12-17 12:32 | HUAWEI OCE-AN50 | 1.0.68 | pkq2no
