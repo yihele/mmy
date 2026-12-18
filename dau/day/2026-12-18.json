@@ -1,13 +1,31 @@
 {
   "date": "2026-12-18",
-  "count": 1,
-  "raw": 1,
+  "count": 4,
+  "raw": 4,
   "devices": [
     {
       "t": "12-18 01:59",
       "model": "blackshark SHARK PAR-A0",
       "ver": "1.0.69",
       "dev": "af4lda"
+    },
+    {
+      "t": "12-18 09:35",
+      "model": "vivo V2047A",
+      "ver": "1.0.69",
+      "dev": "fgdmq1"
+    },
+    {
+      "t": "12-18 09:36",
+      "model": "vivo V2134A",
+      "ver": "1.0.69",
+      "dev": "i8mfna"
+    },
+    {
+      "t": "12-18 09:45",
+      "model": "vivo V2047A",
+      "ver": "1.0.69",
+      "dev": "w8tle0"
     }
   ]
 }
