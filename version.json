@@ -1,7 +1,7 @@
 {
-  "code": 70,
-  "name": "1.0.69",
-  "size": 24618730,
+  "code": 71,
+  "name": "1.1.0",
+  "size": 3802382,
   "force": false,
   "url": "https://github.com/yihele/mmy/releases/latest/download/mmy-latest.apk",
   "ossUrl": "https://mmy-data-umxcinybgs.cn-hangzhou.fcapp.run/apk/latest.bin?k=f4x7388b3l2mt3md",
@@ -11,5 +11,5 @@
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "note": "比价：排序栏截图裁上部放大2.5倍再OCR、认标签剔非汉字、价格升序重试4次；认不到时打全量日志。提示音走包内音频"
+  "note": "1.1.0：商城比价剥离成独立 App「毛毛雨比价」，本体从 23.5MB 降到 3.8MB。要按价格搜商品，请单独装毛毛雨比价"
 }
