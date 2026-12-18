@@ -1,14 +1,18 @@
 # 毛毛雨 · AI 交接说明（精简版）
 
 > 给接手的新 AI / 新电脑看的速查卡。**完整版在仓库根目录 `毛毛雨-安卓原生版-交接.md`**（约 90KB，含 1.0.10 以来每一版的踩坑记录），动手前先读它对应的章节。
-> 当前版本 **1.0.63（versionCode 64）**，更新于 2026-12-16。
-> **要碰「商城比价」先读本文第十一节，再读完整版 §17。** 那一块的设计规则是用户逐条口述定下来的，凭直觉改必返工。
+> 当前版本 **1.1.0（versionCode 71）**，更新于 2026-12-19。
+> **1.1.0 起「商城比价」已整块剥离成独立 App**：包名 `com.mmy.price`，源码在 `../mmy-price/`，自带 `AI交接说明.md`。
+> 本文第十一节和完整版 §17 保留了比价的全部设计依据与踩坑记录——那些结论现在仍然有效，只是代码不在这个工程里了。
 
 ## 一、这是什么
 
 安卓原生 App，包名 `com.mmy.app`，minSdk 24 / targetSdk 33 / compileSdk 34。
 功能：软件库（列表 + 分类 + 搜索 + 详情 + 二维码）、百宝箱（视频解析 / H5 工具容器）、分享海报、自动更新、自绘管理后台。
 前身是 AutoJS6 脚本，2026-11 用 Kotlin 重写。**代码编进 APK，只有数据走云端热更。**
+
+**1.1.0（2026-12-19）起比价功能剥离**，本包从 23.5MB 回到 **3.80MB**，用途单一：
+装软件、下东西、跑 H5 工具。要按价格搜抖音商城商品，去装 `毛毛雨比价`（`com.mmy.price`）。
 
 ## 二、云端是两套，GitHub 为主、阿里云只留下载（1.0.44 起反转，1.0.45 彻底断开）
 
@@ -122,8 +126,9 @@ raw 和 GitHub API 都拿不到时（匿名限额 60 次/小时可能被共享 I
 5. 广告未接（个人主体，穿山甲/优量汇都不收）
 6. 豆包账号自动切号没做
 7. 统计页历史 14 天只显示本机手动补的数
-8. **比价的 OCR 整条链路还没在真机上跑通过一次**。1.0.61 首次真跑卡在「取错窗口」——拿到 2px 空壳，整棵树里没有搜索框（见 §11.6）；1.0.62 已修，待真机验
-9. **「价格」按钮点一次到底是升序还是降序，节点字段没抓到过**，靠点完回读 `↑/↓` 纠正，读不到就按升序算
+8. ~~比价的 OCR 整条链路还没在真机上跑通过一次~~ → **已挪到比价工程**，见 `../mmy-price/AI交接说明.md` 的「还没验证的」
+9. ~~「价格」按钮点一次是升序还是降序~~ → 同样挪到比价工程，那边仍是未解
+10. 1.1.0 剥离后，毛毛雨本体没有任何 native so，`lib/` 目录为空，包体 3.80MB 全是 dex + 资源 + H5
 
 ## 十、本机文件位置
 
@@ -152,7 +157,10 @@ App 打卡 → ntfy（12 小时）→ Actions 每小时第 7 分钟抓 → dau/ 
 `dau/<日期>.txt` 已存在且行数更多时不覆盖，保护历史。
 2026-12-09 和 12-10 早上的明细在接入前就过期了，补不回来。
 
-## 十一、商城比价（1.0.56 起）
+## 十一、商城比价（1.0.56 起；1.1.0 已剥离到独立 App）
+
+**这一节现在只作历史依据读**：代码已经搬到 `../mmy-price/`，新工程有自己的 `AI交接说明.md`。
+下面这些结论仍然成立，改比价时仍然要守。
 
 百宝箱九宫格的一格，`type=native` + `action=PriceWatch`。**全 Kotlin + 无障碍服务，不是 AutoJS 外挂。**
 细节和证据在完整版 **§17**，这里只留动手前必须知道的五条。
@@ -211,3 +219,70 @@ App 打卡 → ntfy（12 小时）→ Actions 每小时第 7 分钟抓 → dau/ 
 **一个编译坑**：`TextRecognizerOptions` 在 `com.google.mlkit.vision.text.latin` 包下，
 写成 `com.google.mlkit.vision.text.TextRecognizerOptions` 编不过。
 包体因 native so 从 3.8MB 涨到 23.8MB，靠 `abiFilters 'arm64-v8a','armeabi-v7a'` 砍 x86。
+
+## 十二、剥离比价（1.1.0，2026-12-19）
+
+### 12.1 为什么要剥
+
+包体 23.5MB，用户第一反应是「太肥」。拆开看，19MB 根本不是毛毛雨的代码：
+
+| 内容 | 压缩后 | 说明 |
+|---|---|---|
+| `lib/arm64-v8a/libmlkit_google_ocr_pipeline.so` | 10.55 MB | ML Kit OCR 引擎，**Stored 不压缩** |
+| `lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so` | 6.47 MB | 同上，32 位版 |
+| `assets/mlkit-google-ocr-models/` | 1.95 MB | gocr 汉字模型 + 布局/语种模型 |
+| **OCR 合计** | **18.98 MB** | |
+| 其余（dex + 资源 + H5） | 4.5 MB | 毛毛雨本体 |
+
+那两个 `.so` 是 **Stored（不压缩）**——Android 要直接 mmap，所以压缩率是 0，这 17MB 一分都省不掉。
+
+**结论**：比价功能自己的代码 + 提示音才一百多 KB，真正吃包体的是 Google 的 OCR 引擎。
+要瘦只能把带 OCR 的那部分整体挪走。
+
+### 12.2 怎么剥的
+
+新工程 `../mmy-price/`（包名 `com.mmy.price`），只搬真正需要的：
+
+- 代码：`PriceWatchService.kt`、`PriceWatchEngine.kt`、`PriceWatchBall.kt`、`PriceWatchActivity.kt`、`Ocr.kt`、`Panel.kt`
+- 资源：`res/xml/price_watch_service.xml`、`res/xml/file_paths.xml`、`res/raw/tishi.wav`、五个 mipmap
+- 依赖：`appcompat` + `cardview` + `core-ktx` + `mlkit:text-recognition-chinese`
+- `U.kt` 新写：原 `Utils.kt` 只用到 `copy`/`copyQuiet`/`toast`/`nowStamp` 四个方法，
+  搬整个 Utils 会连带下载、统计、设备号一堆无关逻辑，所以只抄这四个 + 一个 `Log2`
+
+毛毛雨这边删：上面五个 `.kt`、ML Kit 依赖、`res/raw/tishi.wav`、
+`AndroidManifest` 里的 `PriceWatchActivity` 和 `PriceWatchService` 声明、`ToolboxActivity` 里 `"PriceWatch"` 分支和 `pricewatch` 那条 `Tool`。
+
+**`Panel.kt` 不删**——毛毛雨自己的详情页、编辑页、统计页都在用它。
+
+### 12.3 结果
+
+- 毛毛雨 1.1.0：**3,802,382 字节 = 3.80 MB**，`lib/` 目录为空，`.so` 0 个
+- 毛毛雨比价 1.0.0：16,639,115 字节 = 15.87 MB（只打 `arm64-v8a`，省掉 6.47MB 的 32 位 so）
+
+### 12.4 拆分时的四个坑
+
+1. **`Panel` / `U` / `Log2` 是跨工程的公共件**。比价 5 个文件里用到了 `Panel.dp/text/card`、`U.copy/copyQuiet/toast/nowStamp`、`Log2.w`，
+   新工程必须把这些补齐，否则一片 `Unresolved reference`。
+2. **FileProvider authority 写死在代码里**：`PriceWatchActivity.shareFile()` 里原样写着 `com.mmy.app.fileprovider`，
+   换包名必须同步改代码 + manifest 的 `android:authorities`，只改一处运行时会抛 `IllegalArgumentException`。
+3. **SharedPreferences 不通**：换了 `applicationId`，用户原来填的关键词、参照物、目标价全部读不到，要在新 App 里重填。
+4. **无障碍服务要重新授权**：系统设置里按「服务名」列出，剥出去之后是一条独立条目，需要用户手动再开一次；
+   不会因为毛毛雨已经授权过就自动生效。
+
+### 12.5 1.0.64～1.0.69 的变更（补记，之前没写进文档）
+
+| 版本 | 改了什么 |
+|---|---|
+| 1.0.64 / 65 | 排序栏节点定位改 OCR（`findSortBar` 返回 null，真机 dump 里「价格」0 命中）；点击改 `tapAt` 走 `dispatchGesture` |
+| 1.0.65 / 66 | `matchAnchor` 从「以旗舰开头」退回最朴素 `contains`；`brandOf()`/`BRAND_SUFFIXES` 删除 |
+| 1.0.66 / 67 | 排序三步改为「不摘悬浮窗」（`rawShot`），只有读价才 `cleanShot` |
+| 1.0.67 / 68 | 排序先找「价格」格，找不到才走综合下拉；参照物恢复朴素匹配 |
+| 1.0.68 / 69 | 提示音改成包内 `res/raw/tishi.wav`（C5-E5-G5-C6 琶音）+ `MediaPlayer` + `USAGE_ALARM` + `isLooping` |
+| 1.0.69 / 70 | 排序截图裁上部（4%~44%）放大 2.5 倍再 OCR；`pickLabel`/`pickAscending` 先剔非汉字；价格升序重试 2→4 次；认不到时打全量日志 |
+| 1.1.0 / 71 | 比价剥离，见上 |
+
+**1.0.68 的响铃为什么之前只有震动没有声**，四个问题叠加，写下来免得后人再踩：
+① `Ringtone.play()` 走 `STREAM_RING`，静音模式音量为 0（震动不走音量）；
+② 取 `TYPE_NOTIFICATION` 多数机型只有一声「叮」不是音乐；
+③ `Ringtone` 正在播时再 `play()` 是空操作，`for (i in 0 until RING_TIMES)` 实际只响第一次；
+④ 所有异常被空 `catch {}` 吞掉，失败完全不可见。
