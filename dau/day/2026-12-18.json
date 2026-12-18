@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "count": 4,
-  "raw": 4,
+  "count": 7,
+  "raw": 7,
   "devices": [
     {
       "t": "12-18 01:59",
@@ -26,6 +26,24 @@
       "model": "vivo V2047A",
       "ver": "1.0.69",
       "dev": "w8tle0"
+    },
+    {
+      "t": "12-18 21:41",
+      "model": "HUAWEI ELS-AN00",
+      "ver": "1.0.30",
+      "dev": "lgcw7b"
+    },
+    {
+      "t": "12-18 22:26",
+      "model": "vivo V2134A",
+      "ver": "1.0.69",
+      "dev": "73jsq1"
+    },
+    {
+      "t": "12-18 22:35",
+      "model": "vivo V2047A",
+      "ver": "1.0.69",
+      "dev": "wnasu8"
     }
   ]
 }
