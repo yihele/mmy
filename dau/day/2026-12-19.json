@@ -1,13 +1,37 @@
 {
   "date": "2026-12-19",
-  "count": 1,
-  "raw": 1,
+  "count": 5,
+  "raw": 5,
   "devices": [
     {
       "t": "12-19 00:24",
       "model": "blackshark SHARK PAR-A0",
       "ver": "1.0.69",
       "dev": "af4lda"
+    },
+    {
+      "t": "12-19 21:16",
+      "model": "HUAWEI OCE-AN50",
+      "ver": "1.0.68",
+      "dev": "pkq2no"
+    },
+    {
+      "t": "12-19 22:39",
+      "model": "OPPO PENM00",
+      "ver": "1.1.0",
+      "dev": "hbuaxs"
+    },
+    {
+      "t": "12-19 22:58",
+      "model": "HUAWEI JEF-AN00",
+      "ver": "1.0.69",
+      "dev": "lrvda2"
+    },
+    {
+      "t": "12-19 23:23",
+      "model": "vivo V2047A",
+      "ver": "1.0.69",
+      "dev": "w8tle0"
     }
   ]
 }
