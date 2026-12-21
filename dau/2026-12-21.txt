@@ -1,0 +1,4 @@
+12-21 15:21 | blackshark SHARK PAR-A0 | 1.1.0 | af4lda
+12-21 15:28 | OPPO PENM00 | 1.1.0 | hbuaxs
+12-21 15:30 | vivo V2134A | 1.0.69 | 73jsq1
+12-21 20:36 | vivo V2163A | 1.1.0 | qixvn9

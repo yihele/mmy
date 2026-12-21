@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "count": 4,
+  "raw": 4,
+  "devices": [
+    {
+      "t": "12-21 15:21",
+      "model": "blackshark SHARK PAR-A0",
+      "ver": "1.1.0",
+      "dev": "af4lda"
+    },
+    {
+      "t": "12-21 15:28",
+      "model": "OPPO PENM00",
+      "ver": "1.1.0",
+      "dev": "hbuaxs"
+    },
+    {
+      "t": "12-21 15:30",
+      "model": "vivo V2134A",
+      "ver": "1.0.69",
+      "dev": "73jsq1"
+    },
+    {
+      "t": "12-21 20:36",
+      "model": "vivo V2163A",
+      "ver": "1.1.0",
+      "dev": "qixvn9"
+    }
+  ]
+}
