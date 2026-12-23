@@ -1,13 +1,19 @@
 {
   "date": "2026-12-23",
-  "count": 1,
-  "raw": 1,
+  "count": 2,
+  "raw": 2,
   "devices": [
     {
       "t": "12-23 03:59",
       "model": "Redmi 23013RK75C",
       "ver": "1.0.53",
       "dev": "44nisb"
+    },
+    {
+      "t": "12-23 14:15",
+      "model": "vivo V2047A",
+      "ver": "1.0.69",
+      "dev": "wnasu8"
     }
   ]
 }
