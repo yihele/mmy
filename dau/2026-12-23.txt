@@ -1,2 +1,4 @@
 12-23 03:59 | Redmi 23013RK75C | 1.0.53 | 44nisb
 12-23 14:15 | vivo V2047A | 1.0.69 | wnasu8
+12-23 15:51 | blackshark SHARK PAR-A0 | 1.1.0 | af4lda
+12-23 18:15 | vivo V2047A | 1.0.69 | fgdmq1
