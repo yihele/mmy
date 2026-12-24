@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-24",
+  "count": 1,
+  "raw": 1,
+  "devices": [
+    {
+      "t": "12-24 06:15",
+      "model": "blackshark SHARK PAR-A0",
+      "ver": "1.1.0",
+      "dev": "af4lda"
+    }
+  ]
+}
