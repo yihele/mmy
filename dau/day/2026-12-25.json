@@ -1,13 +1,19 @@
 {
   "date": "2026-12-25",
-  "count": 1,
-  "raw": 1,
+  "count": 2,
+  "raw": 2,
   "devices": [
     {
       "t": "12-25 01:24",
       "model": "Redmi 23013RK75C",
       "ver": "1.0.53",
       "dev": "44nisb"
+    },
+    {
+      "t": "12-25 13:44",
+      "model": "blackshark SHARK PAR-A0",
+      "ver": "1.1.0",
+      "dev": "af4lda"
     }
   ]
 }
